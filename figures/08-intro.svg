@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="324" viewBox="0 0 920 324" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>有一份准确的手册，为什么回答仍然会错？</title>
+<rect width="920" height="324" rx="18" fill="#f5f8fb"/>
+<rect x="26" y="19" width="74" height="38" rx="9" fill="#162e47"/>
+<text x="63" y="46" text-anchor="middle" font-size="21" font-weight="650" fill="white">08</text>
+<text x="123" y="47" text-anchor="start" font-size="25" font-weight="650" fill="#152f47">有一份准确的手册，为什么回答仍然会错？</text>
+<rect x="25" y="84" width="870" height="92" rx="12" fill="white"/>
+<rect x="26" y="84" width="152" height="92" rx="12" fill="#d9efe8"/>
+<text x="102" y="138" text-anchor="middle" font-size="22" font-weight="650" fill="#006f62">只保留前半句</text>
+<text x="286" y="138" text-anchor="middle" font-size="23" font-weight="520" fill="#152f47">签收仅 3 天</text>
+<text x="535" y="138" text-anchor="middle" font-size="23" font-weight="520" fill="#152f47">符合时间条件</text>
+<text x="781" y="138" text-anchor="middle" font-size="23" font-weight="650" fill="#006f62">缺少例外信息</text>
+<path d="M389 130h27l-8 -8m8 8l-8 8" stroke="#006f62" stroke-width="2.5" fill="none"/>
+<path d="M637 130h27l-8 -8m8 8l-8 8" stroke="#006f62" stroke-width="2.5" fill="none"/>
+<rect x="25" y="201" width="870" height="92" rx="12" fill="white"/>
+<rect x="26" y="201" width="152" height="92" rx="12" fill="#e1eafb"/>
+<text x="102" y="255" text-anchor="middle" font-size="22" font-weight="650" fill="#3455a2">保留完整条款</text>
+<text x="286" y="255" text-anchor="middle" font-size="23" font-weight="520" fill="#152f47">签收仅 3 天</text>
+<text x="535" y="255" text-anchor="middle" font-size="23" font-weight="520" fill="#152f47">定制品除外</text>
+<text x="781" y="255" text-anchor="middle" font-size="23" font-weight="650" fill="#3455a2">不适用该条款</text>
+<path d="M389 247h27l-8 -8m8 8l-8 8" stroke="#3455a2" stroke-width="2.5" fill="none"/>
+<path d="M637 247h27l-8 -8m8 8l-8 8" stroke="#3455a2" stroke-width="2.5" fill="none"/>
+</svg>

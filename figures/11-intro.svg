@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="324" viewBox="0 0 920 324" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>新版多答对六道题，是否值得替换旧版？</title>
+<rect width="920" height="324" rx="18" fill="#f5f8fb"/>
+<rect x="26" y="19" width="74" height="38" rx="9" fill="#162e47"/>
+<text x="63" y="46" text-anchor="middle" font-size="21" font-weight="650" fill="white">11</text>
+<text x="123" y="47" text-anchor="start" font-size="25" font-weight="650" fill="#152f47">新版多答对六道题，是否值得替换旧版？</text>
+<rect x="25" y="84" width="870" height="92" rx="12" fill="white"/>
+<rect x="26" y="84" width="152" height="92" rx="12" fill="#d9efe8"/>
+<text x="102" y="138" text-anchor="middle" font-size="23" font-weight="650" fill="#006f62">只比较总分</text>
+<text x="286" y="138" text-anchor="middle" font-size="23" font-weight="520" fill="#152f47">旧版正确 76</text>
+<text x="535" y="138" text-anchor="middle" font-size="23" font-weight="520" fill="#152f47">新版正确 82</text>
+<text x="781" y="138" text-anchor="middle" font-size="23" font-weight="650" fill="#006f62">净增 6</text>
+<path d="M389 130h27l-8 -8m8 8l-8 8" stroke="#006f62" stroke-width="2.5" fill="none"/>
+<path d="M637 130h27l-8 -8m8 8l-8 8" stroke="#006f62" stroke-width="2.5" fill="none"/>
+<rect x="25" y="201" width="870" height="92" rx="12" fill="white"/>
+<rect x="26" y="201" width="152" height="92" rx="12" fill="#e1eafb"/>
+<text x="102" y="255" text-anchor="middle" font-size="23" font-weight="650" fill="#3455a2">逐题配对</text>
+<text x="286" y="255" text-anchor="middle" font-size="23" font-weight="520" fill="#152f47">新增正确 12</text>
+<text x="535" y="255" text-anchor="middle" font-size="23" font-weight="520" fill="#152f47">回退 6</text>
+<text x="781" y="255" text-anchor="middle" font-size="23" font-weight="650" fill="#3455a2">需复核回退样本</text>
+<path d="M389 247h27l-8 -8m8 8l-8 8" stroke="#3455a2" stroke-width="2.5" fill="none"/>
+<path d="M637 247h27l-8 -8m8 8l-8 8" stroke="#3455a2" stroke-width="2.5" fill="none"/>
+</svg>
