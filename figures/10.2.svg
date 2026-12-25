@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" role="img"><title>图文对比学习</title><defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#486279"/></marker></defs>
+<rect x="0" y="0" width="900" height="316" rx="16" fill="#f6f9fc"/>
+<rect x="28" y="20" width="86" height="34" rx="7" fill="#152f47"/>
+<text x="71" y="44" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">10.2</text>
+<text x="132" y="45" font-size="24" font-weight="700" text-anchor="start" fill="#152f47">图文对比学习</text>
+<polyline points="30.00,66.00 870.00,66.00" fill="none" stroke="#d6e3eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135" y="125" width="113" height="51" rx="5" fill="#00776d"/>
+<text x="191.5" y="157.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">0.9</text>
+<rect x="252" y="125" width="113" height="51" rx="5" fill="#e7edf6"/>
+<text x="308.5" y="157.5" font-size="20" font-weight="600" text-anchor="middle" fill="#152f47">0.2</text>
+<rect x="369" y="125" width="113" height="51" rx="5" fill="#e7edf6"/>
+<text x="425.5" y="157.5" font-size="20" font-weight="600" text-anchor="middle" fill="#152f47">0.1</text>
+<rect x="135" y="180" width="113" height="51" rx="5" fill="#e7edf6"/>
+<text x="191.5" y="212.5" font-size="20" font-weight="600" text-anchor="middle" fill="#152f47">0.1</text>
+<rect x="252" y="180" width="113" height="51" rx="5" fill="#00776d"/>
+<text x="308.5" y="212.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">0.8</text>
+<rect x="369" y="180" width="113" height="51" rx="5" fill="#e7edf6"/>
+<text x="425.5" y="212.5" font-size="20" font-weight="600" text-anchor="middle" fill="#152f47">0.3</text>
+<rect x="135" y="235" width="113" height="51" rx="5" fill="#e7edf6"/>
+<text x="191.5" y="267.5" font-size="20" font-weight="600" text-anchor="middle" fill="#152f47">0.2</text>
+<rect x="252" y="235" width="113" height="51" rx="5" fill="#e7edf6"/>
+<text x="308.5" y="267.5" font-size="20" font-weight="600" text-anchor="middle" fill="#152f47">0.3</text>
+<rect x="369" y="235" width="113" height="51" rx="5" fill="#00776d"/>
+<text x="425.5" y="267.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">0.9</text>
+<text x="193" y="106" font-size="17" font-weight="550" text-anchor="middle" fill="#152f47">文 · 山</text>
+<text x="83" y="159" font-size="17" font-weight="550" text-anchor="middle" fill="#152f47">图 · 山</text>
+<text x="310" y="106" font-size="17" font-weight="550" text-anchor="middle" fill="#152f47">文 · 舟</text>
+<text x="83" y="214" font-size="17" font-weight="550" text-anchor="middle" fill="#152f47">图 · 舟</text>
+<text x="427" y="106" font-size="17" font-weight="550" text-anchor="middle" fill="#152f47">文 · 桥</text>
+<text x="83" y="269" font-size="17" font-weight="550" text-anchor="middle" fill="#152f47">图 · 桥</text>
+<rect x="531.0" y="151" width="310" height="78" rx="12" fill="#daefe9"/>
+<text x="686" y="186" font-size="22" font-weight="700" text-anchor="middle" fill="#00776d">图文相似度</text>
+<text x="686" y="213" font-size="18" font-weight="550" text-anchor="middle" fill="#486279">对角线为配对样本</text>
+</svg>

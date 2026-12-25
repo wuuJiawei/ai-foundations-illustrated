@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" role="img"><title>置信度校准与拒答</title><defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#486279"/></marker></defs>
+<rect x="0" y="0" width="900" height="316" rx="16" fill="#f6f9fc"/>
+<rect x="28" y="20" width="86" height="34" rx="7" fill="#152f47"/>
+<text x="71" y="44" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">11.4</text>
+<text x="132" y="45" font-size="24" font-weight="700" text-anchor="start" fill="#152f47">置信度校准与拒答</text>
+<polyline points="30.00,66.00 870.00,66.00" fill="none" stroke="#d6e3eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="75.00,265.00 577.00,265.00" fill="none" stroke="#d0dce6" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="61" y="271.0" font-size="16" font-weight="500" text-anchor="end" fill="#486279">0</text>
+<polyline points="75.00,212.80 577.00,212.80" fill="none" stroke="#d0dce6" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="61" y="218.8" font-size="16" font-weight="500" text-anchor="end" fill="#486279">0.3</text>
+<polyline points="75.00,160.60 577.00,160.60" fill="none" stroke="#d0dce6" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="61" y="166.60000000000002" font-size="16" font-weight="500" text-anchor="end" fill="#486279">0.6</text>
+<polyline points="75.00,108.40 577.00,108.40" fill="none" stroke="#d0dce6" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="61" y="114.4" font-size="16" font-weight="500" text-anchor="end" fill="#486279">0.9</text>
+<text x="75.0" y="292" font-size="17" font-weight="550" text-anchor="middle" fill="#486279">0</text>
+<text x="225.6" y="292" font-size="17" font-weight="550" text-anchor="middle" fill="#486279">0.3</text>
+<text x="376.2" y="292" font-size="17" font-weight="550" text-anchor="middle" fill="#486279">0.6</text>
+<text x="526.8" y="292" font-size="17" font-weight="550" text-anchor="middle" fill="#486279">0.9</text>
+<polyline points="75.00,88.00 75.00,265.00 582.00,265.00" fill="none" stroke="#486279" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="75.00,265.00 78.14,263.91 81.28,262.82 84.41,261.74 87.55,260.65 90.69,259.56 93.83,258.48 96.96,257.39 100.10,256.30 103.24,255.21 106.38,254.12 109.51,253.04 112.65,251.95 115.79,250.86 118.92,249.78 122.06,248.69 125.20,247.60 128.34,246.51 131.47,245.43 134.61,244.34 137.75,243.25 140.89,242.16 144.03,241.07 147.16,239.99 150.30,238.90 153.44,237.81 156.57,236.72 159.71,235.64 162.85,234.55 165.99,233.46 169.12,232.38 172.26,231.29 175.40,230.20 178.54,229.11 181.68,228.03 184.81,226.94 187.95,225.85 191.09,224.76 194.22,223.68 197.36,222.59 200.50,221.50 203.64,220.41 206.78,219.32 209.91,218.24 213.05,217.15 216.19,216.06 219.32,214.97 222.46,213.89 225.60,212.80 228.74,211.71 231.88,210.62 235.01,209.54 238.15,208.45 241.29,207.36 244.43,206.28 247.56,205.19 250.70,204.10 253.84,203.01 256.98,201.93 260.11,200.84 263.25,199.75 266.39,198.66 269.52,197.57 272.66,196.49 275.80,195.40 278.94,194.31 282.07,193.23 285.21,192.14 288.35,191.05 291.49,189.96 294.62,188.88 297.76,187.79 300.90,186.70 304.04,185.61 307.18,184.52 310.31,183.44 313.45,182.35 316.59,181.26 319.73,180.18 322.86,179.09 326.00,178.00 329.14,176.91 332.27,175.82 335.41,174.74 338.55,173.65 341.69,172.56 344.82,171.48 347.96,170.39 351.10,169.30 354.24,168.21 357.38,167.12 360.51,166.04 363.65,164.95 366.79,163.86 369.93,162.77 373.06,161.69 376.20,160.60 379.34,159.51 382.48,158.43 385.61,157.34 388.75,156.25 391.89,155.16 395.02,154.07 398.16,152.99 401.30,151.90 404.44,150.81 407.57,149.73 410.71,148.64 413.85,147.55 416.99,146.46 420.12,145.38 423.26,144.29 426.40,143.20 429.54,142.11 432.68,141.02 435.81,139.94 438.95,138.85 442.09,137.76 445.23,136.67 448.36,135.59 451.50,134.50 454.64,133.41 457.77,132.33 460.91,131.24 464.05,130.15 467.19,129.06 470.32,127.97 473.46,126.89 476.60,125.80 479.74,124.71 482.88,123.62 486.01,122.54 489.15,121.45 492.29,120.36 495.43,119.28 498.56,118.19 501.70,117.10 504.84,116.01 507.98,114.92 511.11,113.84 514.25,112.75 517.39,111.66 520.52,110.58 523.66,109.49 526.80,108.40 529.94,107.31 533.08,106.22 536.21,105.14 539.35,104.05 542.49,102.96 545.62,101.88 548.76,100.79 551.90,99.70 555.04,98.61 558.17,97.53 561.31,96.44 564.45,95.35 567.59,94.26 570.73,93.17 573.86,92.09 577.00,91.00" fill="none" stroke="#486279" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="625" cy="104" r="5" fill="#152f47"/>
+<text x="643" y="110" font-size="19" font-weight="600" text-anchor="start" fill="#152f47">横轴 · 平均置信度</text>
+<circle cx="625" cy="160" r="5" fill="#152f47"/>
+<text x="643" y="166" font-size="19" font-weight="600" text-anchor="start" fill="#152f47">纵轴 · 实际正确率</text>
+<circle cx="625" cy="216" r="5" fill="#00776d"/>
+<text x="643" y="222" font-size="19" font-weight="600" text-anchor="start" fill="#00776d">第一组 0.6 → 0.6</text>
+<circle cx="625" cy="272" r="5" fill="#bd4727"/>
+<text x="643" y="278" font-size="19" font-weight="600" text-anchor="start" fill="#bd4727">第二组 0.9 → 0.7</text>
+<polyline points="526.80,108.40 526.80,143.20" fill="none" stroke="#bd4727" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,4"/>
+<circle cx="376.2" cy="160.60000000000002" r="6" fill="#00776d"/>
+<circle cx="526.8" cy="143.2" r="6" fill="#bd4727"/>
+</svg>

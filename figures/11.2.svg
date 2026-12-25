@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" role="img"><title>检索评测与排名质量</title><defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#486279"/></marker></defs>
+<rect x="0" y="0" width="900" height="316" rx="16" fill="#f6f9fc"/>
+<rect x="28" y="20" width="86" height="34" rx="7" fill="#152f47"/>
+<text x="71" y="44" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">11.2</text>
+<text x="132" y="45" font-size="24" font-weight="700" text-anchor="start" fill="#152f47">检索评测与排名质量</text>
+<polyline points="30.00,66.00 870.00,66.00" fill="none" stroke="#d6e3eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="135" y="116" font-size="18" font-weight="550" text-anchor="middle" fill="#152f47">#1</text>
+<rect x="71.0" y="143" width="128" height="78" rx="12" fill="#e7edf6"/>
+<text x="135" y="178" font-size="22" font-weight="700" text-anchor="middle" fill="#152f47">A</text>
+<text x="135" y="205" font-size="18" font-weight="550" text-anchor="middle" fill="#486279">无关</text>
+<text x="293" y="116" font-size="18" font-weight="550" text-anchor="middle" fill="#152f47">#2</text>
+<rect x="229.0" y="143" width="128" height="78" rx="12" fill="#daefe9"/>
+<text x="293" y="178" font-size="22" font-weight="700" text-anchor="middle" fill="#00776d">B</text>
+<text x="293" y="205" font-size="18" font-weight="550" text-anchor="middle" fill="#486279">相关</text>
+<text x="451" y="116" font-size="18" font-weight="550" text-anchor="middle" fill="#152f47">#3</text>
+<rect x="387.0" y="143" width="128" height="78" rx="12" fill="#e7edf6"/>
+<text x="451" y="178" font-size="22" font-weight="700" text-anchor="middle" fill="#152f47">C</text>
+<text x="451" y="205" font-size="18" font-weight="550" text-anchor="middle" fill="#486279">无关</text>
+<text x="609" y="116" font-size="18" font-weight="550" text-anchor="middle" fill="#152f47">#4</text>
+<rect x="545.0" y="143" width="128" height="78" rx="12" fill="#daefe9"/>
+<text x="609" y="178" font-size="22" font-weight="700" text-anchor="middle" fill="#00776d">D</text>
+<text x="609" y="205" font-size="18" font-weight="550" text-anchor="middle" fill="#486279">相关</text>
+<text x="767" y="116" font-size="18" font-weight="550" text-anchor="middle" fill="#152f47">#5</text>
+<rect x="703.0" y="143" width="128" height="78" rx="12" fill="#daefe9"/>
+<text x="767" y="178" font-size="22" font-weight="700" text-anchor="middle" fill="#00776d">E</text>
+<text x="767" y="205" font-size="18" font-weight="550" text-anchor="middle" fill="#486279">相关</text>
+<polyline points="530.00,83.00 530.00,242.00" fill="none" stroke="#bd4727" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,5"/>
+<text x="298" y="271" font-size="21" font-weight="550" text-anchor="middle" fill="#bd4727">前 3 项 · 命中 B</text>
+<text x="690" y="271" font-size="20" font-weight="550" text-anchor="middle" fill="#00776d">其余相关项 D、E</text>
+</svg>

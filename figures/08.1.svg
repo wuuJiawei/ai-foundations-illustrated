@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" role="img"><title>文档解析、分块与索引版本</title><defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#486279"/></marker></defs>
+<rect x="0" y="0" width="900" height="316" rx="16" fill="#f6f9fc"/>
+<rect x="28" y="20" width="86" height="34" rx="7" fill="#152f47"/>
+<text x="71" y="44" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">08.1</text>
+<text x="132" y="45" font-size="24" font-weight="700" text-anchor="start" fill="#152f47">文档解析、分块与索引版本</text>
+<polyline points="30.00,66.00 870.00,66.00" fill="none" stroke="#d6e3eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="134" font-size="21" font-weight="550" text-anchor="middle" fill="#152f47">片段 1</text>
+<rect x="180" y="101" width="62" height="49" rx="5" fill="#00776d"/>
+<text x="211.0" y="132.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="246" y="101" width="62" height="49" rx="5" fill="#00776d"/>
+<text x="277.0" y="132.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">2</text>
+<rect x="312" y="101" width="62" height="49" rx="5" fill="#00776d"/>
+<text x="343.0" y="132.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="378" y="101" width="62" height="49" rx="5" fill="#ffe3d6"/>
+<text x="409.0" y="132.5" font-size="20" font-weight="600" text-anchor="middle" fill="#bd4727">4</text>
+<text x="96" y="195" font-size="21" font-weight="550" text-anchor="middle" fill="#152f47">片段 2</text>
+<rect x="378" y="162" width="62" height="49" rx="5" fill="#ffe3d6"/>
+<text x="409.0" y="193.5" font-size="20" font-weight="600" text-anchor="middle" fill="#bd4727">4</text>
+<rect x="444" y="162" width="62" height="49" rx="5" fill="#00776d"/>
+<text x="475.0" y="193.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">5</text>
+<rect x="510" y="162" width="62" height="49" rx="5" fill="#00776d"/>
+<text x="541.0" y="193.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">6</text>
+<rect x="576" y="162" width="62" height="49" rx="5" fill="#ffe3d6"/>
+<text x="607.0" y="193.5" font-size="20" font-weight="600" text-anchor="middle" fill="#bd4727">7</text>
+<text x="96" y="256" font-size="21" font-weight="550" text-anchor="middle" fill="#152f47">片段 3</text>
+<rect x="576" y="223" width="62" height="49" rx="5" fill="#ffe3d6"/>
+<text x="607.0" y="254.5" font-size="20" font-weight="600" text-anchor="middle" fill="#bd4727">7</text>
+<rect x="642" y="223" width="62" height="49" rx="5" fill="#00776d"/>
+<text x="673.0" y="254.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">8</text>
+<rect x="708" y="223" width="62" height="49" rx="5" fill="#00776d"/>
+<text x="739.0" y="254.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">9</text>
+<rect x="774" y="223" width="62" height="49" rx="5" fill="#00776d"/>
+<text x="805.0" y="254.5" font-size="20" font-weight="600" text-anchor="middle" fill="#ffffff">10</text>
+<polyline points="409.00,154.00 409.00,162.00" fill="none" stroke="#bd4727" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,5"/>
+<polyline points="607.00,215.00 607.00,223.00" fill="none" stroke="#bd4727" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,5"/>
+</svg>
