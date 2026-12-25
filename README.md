@@ -2,7 +2,7 @@
 
 **从向量内积推导注意力，从概率分布推导训练目标，再将模型接入可验证的应用系统。**
 
-[开始阅读](chapters/01.md)　·　[一次训练的完整推导](lab/README.md)　·　[Python 实验](lab/experiments.py)
+[从数学基础开始](chapters/01.md)　·　[什么是 Transformer？](chapters/05.md)　·　[一次训练的完整推导](lab/README.md)　·　[Python 实验](lab/experiments.py)
 
 ![数学基础支撑模型原理与应用设计，两条路径在系统评测中汇合](figures/map.svg)
 

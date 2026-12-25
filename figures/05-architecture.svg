@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 394" width="900" height="394" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#152f47">
+<title>用于续写的 Transformer 如何组织计算</title>
+<desc>输入编码形成数值表示，经过多层自注意力与前馈网络，再用最后位置的结果预测下一个词元。</desc>
+<rect width="900" height="394" rx="18" fill="#f5f8fb"/>
+<rect x="228" y="28" width="444" height="322" rx="18" fill="#e1efec" stroke="#9fccc2"/>
+<rect x="255" y="86" width="390" height="91" rx="12" fill="white"/>
+<rect x="255" y="218" width="390" height="91" rx="12" fill="white"/>
+<rect x="20" y="92" width="174" height="82" rx="12" fill="#e0e8fb"/>
+<rect x="706" y="222" width="174" height="82" rx="12" fill="#152f47"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#345a70">
+<path d="M107 59V86L101 79M107 86L113 79 M194 133H248L239 126M248 133L239 140 M450 178V211L443 203M450 211L457 203 M645 263H699L690 256M699 263L690 270 M793 305V331L786 323M793 331L800 323"/>
+</g>
+<g text-anchor="middle" font-size="22" font-weight="650">
+<text x="107" y="45">输入句子</text><text x="107" y="126">输入编码</text><text x="107" y="155" font-size="17">文字转为数值</text>
+<text x="450" y="65" fill="#006a61">一个 Transformer 层</text>
+<text x="450" y="122" fill="#006a61">自注意力</text><text x="450" y="155" font-size="19" font-weight="450">各位置按相关程度汇总上下文</text>
+<text x="450" y="254" fill="#006a61">前馈网络</text><text x="450" y="287" font-size="19" font-weight="450">各位置分别加工汇总后的信息</text>
+<text x="450" y="337" font-size="17" fill="#006a61">前一层的输出成为下一层的输入</text>
+<text x="793" y="255" fill="white">输出端</text><text x="793" y="286" font-size="17" fill="white">计算候选概率</text>
+<text x="793" y="361">下一个词元</text>
+<text x="783" y="209" font-size="17" fill="#4b6174">经过多层后</text>
+</g>
+<text x="25" y="379" font-size="16" fill="#4b6174">简图省略残差连接与归一化，详见 05.3。</text>
+</svg>

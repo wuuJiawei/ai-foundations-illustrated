@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#152f47">
+<title>相同的“用它来”，不同的上下文</title>
+<desc>两句只替换钥匙和剪刀。指代关系改变，可能的续写也从开门变为剪纸。箭头为教学示意。</desc>
+<rect width="900" height="350" rx="18" fill="#f5f8fb"/>
+<g font-size="19" fill="#4b6174" font-weight="600">
+<text x="40" y="40">只替换一个名词</text><text x="368" y="40">相同的结尾</text><text x="697" y="40">可能的续写</text>
+</g>
+<path d="M40 56H860M40 181H860" stroke="#d8e2eb"/>
+<g font-size="30" font-weight="550">
+<text x="40" y="147">我拿起一把</text><text x="40" y="270">我拿起一把</text>
+<text x="303" y="147">，用</text><text x="303" y="270">，用</text>
+<text x="445" y="147">来……</text><text x="445" y="270">来……</text>
+</g>
+<g fill="#d1eee7"><rect x="204" y="105" width="96" height="58" rx="10"/><rect x="370" y="105" width="60" height="58" rx="10"/></g>
+<g fill="#e0e8fb"><rect x="204" y="228" width="96" height="58" rx="10"/><rect x="370" y="228" width="60" height="58" rx="10"/></g>
+<g text-anchor="middle" font-size="30" font-weight="700">
+<g fill="#006e62"><text x="252" y="146">钥匙</text><text x="400" y="146">它</text><rect x="660" y="101" width="180" height="66" rx="12"/></g>
+<g fill="#3257aa"><text x="252" y="269">剪刀</text><text x="400" y="269">它</text><rect x="660" y="224" width="180" height="66" rx="12"/></g>
+<text x="750" y="146" fill="white">开门</text><text x="750" y="269" fill="white">剪纸</text>
+</g>
+<g fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M252 99 C252 64 400 64 400 98 M393 90 L400 98 407 90 M565 134H626L615 124M626 134L615 144" stroke="#00776d"/>
+<path d="M252 222 C252 187 400 187 400 221 M393 213 L400 221 407 213 M565 257H626L615 247M626 257L615 267" stroke="#3257aa"/>
+</g>
+<text x="40" y="329" font-size="18" fill="#4b6174">弧线表示有助于判断“它”所指对象的信息。图中仅展示一种合理续写。</text>
+</svg>
